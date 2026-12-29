@@ -5,7 +5,6 @@ dependencies {
     testCompileOnly libs.lombok
     testAnnotationProcessor libs.lombok
 
-    implementation libs.swingx.all
     implementation libs.swing.base.components
     implementation libs.model.data
     implementation libs.state.pattern
