@@ -20,6 +20,10 @@ CHANGED:
   and a release without a key are refused. The OSSRH this project published to is shut down: its settings
   are gone, the build no longer needs `ossrhUsername` and `ossrhPassword` to start, and snapshots resolve
   from the Central Portal's snapshot repository. `tagRelease` refuses a SNAPSHOT version
+- the `-javadoc.jar` holds the documentation of the library. The build left the library's own packages out
+  of it, so the jars of 2 and 2.1 are empty. An error or a warning of javadoc now breaks the build
+- `AbstractWizardModel.setAllValid()` says in its documentation what it does: it leaves the flag for finish
+  as it is
 
 FIXED:
 

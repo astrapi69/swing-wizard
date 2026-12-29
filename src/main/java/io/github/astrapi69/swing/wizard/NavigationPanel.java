@@ -47,16 +47,32 @@ public class NavigationPanel<T> extends BasePanel<T>
 	/** The Constant serialVersionUID. */
 	private static final long serialVersionUID = 1L;
 
-	/** The cancel button. */
+	/**
+	 * The cancel button.
+	 *
+	 * @return the cancel button
+	 */
 	private JButton btnCancel;
 
-	/** The finish button. */
+	/**
+	 * The finish button.
+	 *
+	 * @return the finish button
+	 */
 	private JButton btnFinish;
 
-	/** The next button. */
+	/**
+	 * The next button.
+	 *
+	 * @return the next button
+	 */
 	private JButton btnNext;
 
-	/** The previous button. */
+	/**
+	 * The previous button.
+	 *
+	 * @return the previous button
+	 */
 	private JButton btnPrevious;
 
 	/**

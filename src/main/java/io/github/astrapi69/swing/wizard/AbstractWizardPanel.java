@@ -47,13 +47,31 @@ public abstract class AbstractWizardPanel<T> extends BasePanel<T>
 	/** The Constant serialVersionUID. */
 	private static final long serialVersionUID = 1L;
 
-	/** The navigation panel. */
+	/**
+	 * The navigation panel.
+	 *
+	 * @param navigationPanel
+	 *            the new navigation panel
+	 * @return the navigation panel
+	 */
 	private NavigationPanel<BaseWizardStateMachineModel<T>> navigationPanel;
 
-	/** The state machine. */
+	/**
+	 * The state machine.
+	 *
+	 * @param stateMachine
+	 *            the new state machine
+	 * @return the state machine
+	 */
 	private BaseWizardStateMachineModel<T> stateMachine;
 
-	/** The wizard content panel. */
+	/**
+	 * The wizard content panel.
+	 *
+	 * @param wizardContentPanel
+	 *            the new wizard content panel
+	 * @return the wizard content panel
+	 */
 	private BaseWizardContentPanel<T> wizardContentPanel;
 
 	/**
