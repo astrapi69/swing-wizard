@@ -13,6 +13,13 @@ CHANGED:
 - update of test dependency junit-jupiter to new minor version 5.11.0
 - the dependency on swingx-all is gone: no class used it, and every consumer got its 1.5 MB on the runtime
   class path (#11)
+- releases go to Maven Central through the Central Portal, as in the rest of the family: the
+  `com.gradleup.nmcp` plugin uploads, the maintainer releases each deployment in the Portal, and a
+  `RELEASE-*` tag runs the new `publish.yml`, which signs with the signing subkey that the secret
+  `GPG_KEY_ID` names. An upload leaves only from CI, a release only from its tag; a half-configured key
+  and a release without a key are refused. The OSSRH this project published to is shut down: its settings
+  are gone, the build no longer needs `ossrhUsername` and `ossrhPassword` to start, and snapshots resolve
+  from the Central Portal's snapshot repository. `tagRelease` refuses a SNAPSHOT version
 
 Version 2.1
 -------------
