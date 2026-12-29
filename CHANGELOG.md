@@ -11,6 +11,8 @@ CHANGED:
 - update of dependency state-pattern to new version 7.1
 - update of test dependency file-worker version to 17.4
 - update of test dependency junit-jupiter to new minor version 5.11.0
+- the dependency on swingx-all is gone: no class used it, and every consumer got its 1.5 MB on the runtime
+  class path (#11)
 
 Version 2.1
 -------------
