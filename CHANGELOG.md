@@ -21,6 +21,12 @@ CHANGED:
   are gone, the build no longer needs `ossrhUsername` and `ossrhPassword` to start, and snapshots resolve
   from the Central Portal's snapshot repository. `tagRelease` refuses a SNAPSHOT version
 
+FIXED:
+
+- a `NavigationState` allows the steps its name lists: `CANCEL` allowed to go on and not to cancel,
+  `CANCEL_FINISH` allowed to go back and on and neither to cancel nor to finish, and `NEXT_CANCEL_FINISH`
+  allowed to go back and not to cancel, because their values stood in another order than the fields
+
 Version 2.1
 -------------
 
