@@ -42,17 +42,17 @@ public enum NavigationState
 	/**
 	 * Cancel navigation state.
 	 */
-	CANCEL(false, false, true, false),
+	CANCEL(true, false, false, false),
 
 	/**
 	 * Cancel finish navigation state.
 	 */
-	CANCEL_FINISH(false, false, true, true),
+	CANCEL_FINISH(true, true, false, false),
 
 	/**
 	 * Next cancel finish navigation state.
 	 */
-	NEXT_CANCEL_FINISH(false, true, true, true),
+	NEXT_CANCEL_FINISH(true, true, true, false),
 
 	/**
 	 * Previous next cancel finish navigation state.
