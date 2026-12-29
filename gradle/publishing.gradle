@@ -17,7 +17,8 @@ delombok {
     modulePath.from(sourceSets.main.compileClasspath)
     doLast {
         def written = fileTree(target).matching { include '**/*.java' }.files
-        def untouched = written.findAll { it.getText('UTF-8').contains('import lombok.') }
+        // @NonNull is the one annotation delombok keeps
+        def untouched = written.findAll { it.getText('UTF-8') =~ /import lombok\.(?!NonNull;)/ }
         if (written.isEmpty() || !untouched.isEmpty()) {
             throw new GradleException("delombok wrote ${written.size()} files, "
                 + "${untouched.size()} of them still with Lombok annotations: ${untouched*.name}")
