@@ -64,15 +64,31 @@ public enum NavigationState
 	 */
 	RESET(false, false, false, false);
 
-	/** The flag that signals if cancel is valid or not. */
+	/**
+	 * The flag that signals if cancel is valid or not.
+	 *
+	 * @return true, if cancel is valid
+	 */
 	private final boolean validCancel;
 
-	/** The flag that signals if finish is valid or not. */
+	/**
+	 * The flag that signals if finish is valid or not.
+	 *
+	 * @return true, if finish is valid
+	 */
 	private final boolean validFinish;
 
-	/** The flag that signals if next is valid or not. */
+	/**
+	 * The flag that signals if next is valid or not.
+	 *
+	 * @return true, if next is valid
+	 */
 	private final boolean validNext;
 
-	/** The flag that signals if previous is valid or not. */
+	/**
+	 * The flag that signals if previous is valid or not.
+	 *
+	 * @return true, if previous is valid
+	 */
 	private final boolean validPrevious;
 }
