@@ -29,6 +29,7 @@ CHANGED:
   of it, so the jars of 2 and 2.1 are empty. An error or a warning of javadoc now breaks the build
 - `AbstractWizardModel.setAllValid()` says in its documentation what it does: it leaves the flag for finish
   as it is
+- the javadoc jar holds no web fonts any more, which made it about 4 MB larger; the pages use the fonts of the system
 
 REMOVED:
 
