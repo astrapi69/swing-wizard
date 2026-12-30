@@ -26,7 +26,7 @@ module io.github.astrapisixtynine.swing.wizard.main
 	requires java.desktop;
 	requires static lombok;
 	requires model.data;
-	requires swing.base.components.main;
+	requires io.github.astrapisixtynine.swing.base.components;
 
 	exports io.github.astrapi69.swing.wizard;
 	exports io.github.astrapi69.swing.wizard.model;
