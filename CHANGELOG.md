@@ -12,6 +12,9 @@ CHANGED:
   to 0.67.0 under its new id 'io.github.ben-manes.versions'
 - update of dependency lombok to new version 1.18.48, which is needed at compile time only
 - Spotless keeps the license header, and tagRelease calls git itself
+- update of dependency swing-base-components to new major version 5.3.1, whose module is named
+  io.github.astrapisixtynine.swing.base.components, and model-data to 3.2.1
+- update of test dependencies junit-jupiter to version 6.1.3, file-worker to 21.1 and silly-io to 5.0
 - update of dependency state-pattern to new version 7.1
 - the dependency on swingx-all is gone: no class used it, and every consumer got its 1.5 MB on the runtime
   class path (#11)
