@@ -1,16 +1,18 @@
 ## Change log
 ----------------------
 
-Version 2.2-SNAPSHOT
+Version 3-SNAPSHOT
 -------------
 
 CHANGED:
 
-- update gradle to new version 8.10
-- update of gradle-plugin dependency with id 'io.freefair.lombok' to new patch version 8.7.1
+- this version needs Java 25, which makes it a new major version; 2.1 is the last one for Java 17
+- update of gradle to new version 9.9.4
+- update of gradle plugins: spotless to version 8.12.0, version-catalog-update to 1.1.3, lombok to 9.8.3, and versions
+  to 0.67.0 under its new id 'io.github.ben-manes.versions'
+- update of dependency lombok to new version 1.18.48, which is needed at compile time only
+- Spotless keeps the license header, and tagRelease calls git itself
 - update of dependency state-pattern to new version 7.1
-- update of test dependency file-worker version to 17.4
-- update of test dependency junit-jupiter to new minor version 5.11.0
 - the dependency on swingx-all is gone: no class used it, and every consumer got its 1.5 MB on the runtime
   class path (#11)
 - releases go to Maven Central through the Central Portal, as in the rest of the family: the
@@ -24,6 +26,11 @@ CHANGED:
   of it, so the jars of 2 and 2.1 are empty. An error or a warning of javadoc now breaks the build
 - `AbstractWizardModel.setAllValid()` says in its documentation what it does: it leaves the flag for finish
   as it is
+
+REMOVED:
+
+- the gradle plugins license and grgit, and with the license plugin the file LICENSE.txt in the jar, a template that
+  named neither the year nor the owner
 
 FIXED:
 
